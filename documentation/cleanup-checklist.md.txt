@@ -1,0 +1,56 @@
+# Cleanup Checklist
+
+## Project: Linux Web Server on Google Cloud Platform
+
+Before considering this project complete, verify the following:
+
+- [ ] Website deployment verified
+- [ ] Screenshots captured
+- [ ] Documentation completed
+- [ ] GitHub repository updated
+
+---
+
+## Google Cloud Resources
+
+### Virtual Machine
+
+- [ ] Stop the VM when not in use
+- [ ] Delete the VM if the project is finished
+
+---
+
+### Persistent Disk
+
+- [ ] Ensure no unused disks remain
+
+---
+
+### External IP
+
+- [ ] Verify no unused static IP addresses exist
+
+---
+
+### Snapshots
+
+- [ ] Delete unnecessary snapshots
+
+---
+
+### Firewall Rules
+
+- [ ] Remove custom firewall rules if they are no longer needed
+
+---
+
+## Billing Verification
+
+- [ ] Review the Billing Dashboard
+- [ ] Confirm no unexpected charges
+
+---
+
+## Final Status
+
+Project successfully completed and cloud resources verified.

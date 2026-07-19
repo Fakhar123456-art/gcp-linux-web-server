@@ -1,0 +1,110 @@
+# Troubleshooting Guide
+
+# Linux Web Server on Google Cloud Platform
+
+---
+
+## Issue 1: Unable to Connect via SSH
+
+### Possible Causes
+
+- VM is stopped
+- Incorrect permissions
+- Network issue
+
+### Solution
+
+- Verify the VM status is **Running**
+- Click the **SSH** button from the Google Cloud Console
+- Check your internet connection
+
+---
+
+## Issue 2: Website Not Loading
+
+### Possible Causes
+
+- Nginx service is stopped
+- Firewall rule for HTTP is disabled
+- Incorrect External IP address
+
+### Solution
+
+Check Nginx status:
+
+systemctl status nginx
+
+If stopped, start it:
+sudo systemctl start nginx
+Verify that **Allow HTTP Traffic** is enabled in the VM settings.
+
+---
+
+## Issue 3: Default Nginx Page Appears Instead of Portfolio
+
+### Possible Causes
+
+- Portfolio files were not copied correctly
+- Old default files still exist
+
+### Solution
+
+Remove the existing files:
+sudo rm -rf /var/www/html/*
+
+
+Copy the portfolio files again:
+sudo cp -r portfolio-responsive-complete-main/* /var/www/html/
+
+---
+
+## Issue 4: unzip Command Not Found
+
+### Cause
+
+The unzip package is not installed.
+
+### Solution
+
+Install unzip:
+
+sudo apt update
+sudo apt install unzip -y
+
+---
+
+## Issue 5: Permission Denied
+
+### Cause
+
+The current user does not have permission to modify system directories.
+
+### Solution
+
+Use sudo before commands:
+
+sudo cp
+sudo rm
+sudo systemctl
+
+
+---
+
+## Issue 6: Nginx Service Not Running
+
+### Check Service
+
+systemctl status nginx
+
+Restart the service:
+sudo systemctl restart nginx
+
+
+---
+
+## Best Practices
+
+- Verify commands before executing them.
+- Create backups before replacing website files.
+- Confirm firewall rules before testing the website.
+- Test the application after every major change.

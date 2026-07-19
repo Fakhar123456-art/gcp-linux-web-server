@@ -1,0 +1,43 @@
+# Lessons Learned
+
+## Project: Linux Web Server on Google Cloud Platform
+
+This project provided practical experience with deploying and managing a Linux-based web server on Google Cloud Platform.
+
+## Technical Skills Gained
+
+- Created and managed a Google Compute Engine virtual machine.
+- Connected securely to a Linux server using SSH.
+- Performed basic Linux system administration.
+- Updated software packages using APT.
+- Installed and managed the Nginx web server.
+- Deployed a static portfolio website.
+- Worked with the Nginx document root (`/var/www/html`).
+- Created backups before replacing production files.
+- Verified services using `systemctl`.
+- Documented deployment and troubleshooting procedures.
+- Practiced cloud resource cleanup to avoid unnecessary costs.
+
+## Challenges Faced
+
+- Selecting the correct VM configuration.
+- Understanding Linux file permissions.
+- Learning the Linux directory structure.
+- Deploying website files to the correct location.
+- Understanding the relationship between the firewall, VM, and web server.
+
+## Key Takeaways
+
+- Always create backups before making changes.
+- Verify services after installation.
+- Keep documentation updated.
+- Follow the principle of making one change at a time and testing after each change.
+- Shut down cloud resources when they are not required to avoid unexpected costs.
+
+## Future Improvements
+
+- Configure HTTPS using SSL/TLS.
+- Register and connect a custom domain.
+- Automate deployment using scripts.
+- Deploy using Docker containers.
+- Add monitoring and logging.

@@ -1,0 +1,118 @@
+# Commands Used – Linux Web Server on Google Cloud
+
+## 1. Update Package Repository
+
+### Command
+sudo apt update
+### Purpose
+Updates Ubuntu's package index so the latest software versions can be installed.
+
+---
+
+## 2. Install Nginx
+
+### Command
+sudo apt install nginx -y
+### Purpose
+Installs the Nginx web server.
+
+---
+
+## 3. Check Nginx Status
+
+### Command
+systemctl status nginx
+### Purpose
+Verifies that the Nginx service is running correctly.
+
+---
+
+## 4. View Website Directory
+
+### Command
+ls -la /var/www/html
+### Purpose
+Lists all files inside the Nginx document root.
+
+---
+
+## 5. Navigate to Website Directory
+
+### Command
+cd /var/www/html
+### Purpose
+Moves to the directory where Nginx serves website files.
+
+---
+
+## 6. Backup Existing Website
+
+### Command
+sudo cp -r /var/www/html /var/www/html-backup
+### Purpose
+Creates a backup before deploying a new version of the website.
+
+---
+
+## 7. Install unzip
+
+### Command
+sudo apt install unzip -y
+### Purpose
+Installs the unzip utility required to extract ZIP archives.
+
+---
+
+## 8. Extract Portfolio Files
+
+### Command
+unzip portfolio-responsive-complete-main.zip
+### Purpose
+Extracts the website files from the ZIP archive.
+
+---
+
+## 9. Remove Existing Website
+
+### Command
+sudo rm -rf /var/www/html/*
+### Purpose
+Removes the old website files before deploying the new version.
+
+---
+
+## 10. Copy New Website
+
+### Command
+
+sudo cp -r * /var/www/html/
+### Purpose
+Copies the portfolio website into the Nginx web root.
+
+---
+
+## 11. Verify Deployment
+
+### Command
+ls -la /var/www/html
+### Purpose
+Confirms that the website files were copied successfully.
+
+---
+
+## 12. Verify Current User
+
+### Command
+whoami
+### Purpose
+Displays the currently logged-in Linux user.
+
+---
+
+## 13. Display Current Directory
+
+### Command
+pwd
+### Purpose
+Displays the current working directory.
+---

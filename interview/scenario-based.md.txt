@@ -1,0 +1,56 @@
+# Scenario-Based Interview Questions
+
+## Scenario 1
+
+Your website is not opening.
+
+How would you troubleshoot the issue?
+
+### Answer
+
+1. Verify that the VM is running.
+2. Check the external IP address.
+3. Verify the firewall rule allows HTTP traffic.
+4. Check the Nginx service using:
+
+```bash
+systemctl status nginx
+```
+
+5. Restart Nginx if required.
+6. Verify the website files exist in `/var/www/html`.
+
+---
+
+## Scenario 2
+
+You accidentally deleted your website files.
+
+What would you do?
+
+### Answer
+
+Restore the website from the backup created before deployment.
+
+---
+
+## Scenario 3
+
+The SSH button is not working.
+
+### Answer
+
+- Verify the VM is running.
+- Check internet connectivity.
+- Verify IAM permissions.
+- Retry from the Google Cloud Console.
+
+---
+
+## Scenario 4
+
+A teammate wants to deploy the same project.
+
+### Answer
+
+Share the repository, deployment guide, architecture diagram, and required commands so they can reproduce the environment consistently.

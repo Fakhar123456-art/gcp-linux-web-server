@@ -1,0 +1,91 @@
+# Architecture Explanation
+
+## Overview
+
+This project hosts a static portfolio website on a Google Cloud Platform virtual machine using Nginx as the web server.
+
+The website is accessible over HTTP through the VM's external IP address.
+
+---
+
+## Components
+
+### Internet
+
+The client (browser) sends an HTTP request using the VM's external IP address.
+
+---
+
+### Google Cloud Firewall
+
+The firewall allows inbound HTTP traffic on port 80 so users can access the website.
+
+---
+
+### Compute Engine VM
+
+An Ubuntu Linux virtual machine acts as the web server.
+
+Responsibilities:
+
+- Runs Ubuntu Linux
+- Hosts Nginx
+- Stores website files
+- Responds to client requests
+
+---
+
+### Ubuntu Linux
+
+Ubuntu provides the operating system responsible for:
+
+- File management
+- Package management
+- Process management
+- Service management
+
+---
+
+### Nginx
+
+Nginx listens for incoming HTTP requests on port 80.
+
+When a browser requests the website, Nginx serves the files stored in:
+
+/var/www/html
+
+---
+
+### Portfolio Website
+
+The website consists of:
+
+- HTML
+- CSS
+- JavaScript
+- Images
+- Resume PDF
+
+These files are served directly by Nginx.
+
+---
+
+## Request Flow
+
+1. User enters the VM's External IP in a browser.
+2. The request reaches Google Cloud.
+3. The firewall allows HTTP traffic.
+4. The request reaches the Compute Engine VM.
+5. Nginx receives the request.
+6. Nginx reads the files from `/var/www/html`.
+7. The website is returned to the user's browser.
+
+---
+
+## Key Services Used
+
+- Google Compute Engine
+- Ubuntu Linux
+- Nginx
+- Google Cloud Firewall
+- SSH

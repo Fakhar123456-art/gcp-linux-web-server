@@ -1,0 +1,159 @@
+# Deployment Guide
+
+# Project: Linux Web Server on Google Cloud Platform
+
+---
+
+# Project Overview
+
+This project demonstrates how to deploy a static portfolio website on Google Cloud Platform using Compute Engine and Nginx.
+
+The web server runs on an Ubuntu Server 24.04 LTS virtual machine and is accessible over the internet using the VM's external IP address.
+
+---
+
+# Objectives
+
+- Create a virtual machine using Google Compute Engine
+- Connect securely using SSH
+- Install and configure Nginx
+- Deploy a static portfolio website
+- Verify website accessibility
+- Practice Linux administration and cloud deployment
+
+---
+
+# Prerequisites
+
+Before starting, ensure you have:
+
+- Google Cloud account
+- Billing enabled
+- Compute Engine API enabled
+- Basic Linux command knowledge
+- Internet connection
+
+---
+
+# Step 1 — Create a Compute Engine VM
+
+Configuration used:
+
+| Setting | Value |
+|---------|-------|
+| Name | web-server-01 |
+| Region | us-central1 |
+| Zone | us-central1-c |
+| Machine Type | e2-micro |
+| Operating System | Ubuntu Server 24.04 LTS |
+| Boot Disk | 10 GB Standard Persistent Disk |
+
+Enable:
+
+- Allow HTTP Traffic
+
+---
+
+# Step 2 — Connect using SSH
+
+Click **SSH** from the VM Instances page.
+
+Verify the connection:
+
+
+whoami
+pwd
+
+
+Expected output:
+
+- Current user
+- Home directory
+
+---
+
+# Step 3 — Update Ubuntu
+
+
+sudo apt update
+Purpose:
+Updates package information before installing software.
+
+---
+
+# Step 4 — Install Nginx
+
+
+sudo apt install nginx -y
+Purpose:
+Installs the Nginx web server.
+
+---
+
+# Step 5 — Verify Installation
+systemctl status nginx
+Expected:
+Active: active (running)
+
+---
+
+# Step 6 — Backup Existing Website
+
+sudo cp -r /var/www/html /var/www/html-backup
+Purpose:
+Creates a backup before deploying the new website.
+
+---
+
+# Step 7 — Upload Website Files
+
+Upload the portfolio ZIP file to the VM.
+
+Install unzip if required:
+sudo apt install unzip -y
+Extract:
+unzip portfolio-responsive-complete-main.zip
+
+
+---
+
+# Step 8 — Deploy Website
+
+Remove default files:
+
+sudo rm -rf /var/www/html/*
+
+Copy new files:
+sudo cp -r portfolio-responsive-complete-main/* /var/www/html/
+
+
+---
+
+# Step 9 — Verify Deployment
+
+Visit:
+
+
+http://<EXTERNAL-IP>
+
+The portfolio website should load successfully.
+
+---
+
+# Step 10 — Testing
+
+Verify:
+
+- SSH connection works
+- VM status is Running
+- Nginx service is Active
+- Website loads successfully
+- Static assets (CSS, JavaScript, images) load correctly
+
+---
+
+# Deployment Result
+
+The portfolio website was successfully deployed on Google Cloud Platform using Compute Engine and Nginx.
+
+The application is publicly accessible through the VM's external IP address.

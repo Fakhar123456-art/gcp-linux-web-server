@@ -1,0 +1,81 @@
+# Interview Questions
+
+## Beginner Level
+
+### 1. What is Google Compute Engine?
+
+**Answer:**
+
+Google Compute Engine is an Infrastructure as a Service (IaaS) offering that allows users to create and manage virtual machines on Google Cloud.
+
+---
+
+### 2. Why did you use Ubuntu?
+
+**Answer:**
+
+Ubuntu Server is stable, widely used, open source, and well supported for cloud deployments.
+
+---
+
+### 3. What is Nginx?
+
+**Answer:**
+
+Nginx is a high-performance web server and reverse proxy used to serve websites and applications.
+
+---
+
+### 4. What is SSH?
+
+**Answer:**
+
+SSH (Secure Shell) is a secure protocol used to remotely connect to and manage Linux servers.
+
+---
+
+### 5. What is the purpose of `/var/www/html`?
+
+**Answer:**
+
+It is the default directory where Nginx stores website files.
+
+---
+
+### 6. Why is port 80 used?
+
+**Answer:**
+
+Port 80 is the default port for HTTP traffic.
+
+---
+
+### 7. Why did you enable the firewall rule?
+
+**Answer:**
+
+To allow incoming HTTP requests so users can access the website.
+
+---
+
+### 8. What happens when a user visits your website?
+
+**Answer:**
+
+The browser sends an HTTP request to the VM's external IP. The firewall allows the request, Nginx receives it, reads the website files from `/var/www/html`, and returns the web page to the browser.
+
+---
+
+### 9. How do you check if Nginx is running?
+
+```bash
+systemctl status nginx
+```
+
+---
+
+### 10. Why should you stop a VM after completing your work?
+
+**Answer:**
+
+Stopping a VM helps avoid unnecessary resource usage and, depending on the resources attached, can reduce costs.
